@@ -7425,6 +7425,33 @@ h6 {
   margin-bottom: 0;
 }
 
+.modern-news-page .event_body p.event_desc {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.modern-news-page .event_credit {
+  display: block;
+  margin-top: 10px;
+  font-size: 11px;
+  color: #8a9a9e;
+}
+
+.modern-news-page .event_credit a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.modern-news-page .event_image.event_image_logo {
+  background: #fff;
+}
+
+.modern-news-page .event_image.event_image_logo img {
+  object-fit: contain;
+  padding: 16px;
+}
+
 .modern-news-page .event_card.hidden_event {
   display: none;
 }
