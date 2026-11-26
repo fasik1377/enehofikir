@@ -7261,6 +7261,42 @@ h6 {
   height: 420px;
 }
 
+.modern-news-page .news_gallery_link {
+  display: block;
+  cursor: zoom-in;
+}
+
+.modern-news-page .news_gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+  padding: 10px 10px 0;
+}
+
+.modern-news-page .news_gallery .news_gallery_link {
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.modern-news-page .news_gallery img {
+  display: block;
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.modern-news-page .news_gallery .news_gallery_link:hover img {
+  transform: scale(1.06);
+  opacity: 0.9;
+}
+
+@media (max-width: 575px) {
+  .modern-news-page .news_gallery img {
+    height: 80px;
+  }
+}
+
 .modern-news-page .blog_item_img .blog_item_date {
   left: 24px;
   bottom: 24px;
